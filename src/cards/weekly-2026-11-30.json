@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "cul-wk20261130-cereal",
+    "cat": "Food",
+    "title": "Milk Money",
+    "q": "A breakfast cereal",
+    "rule": "Any named breakfast cereal product counts, including own-brand and generic names; plain porridge and loose muesli do not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "Cornflakes",
+        "Weetabix",
+        "Cheerios",
+        "Coco Pops",
+        "Frosties",
+        "Rice Krispies"
+      ],
+      "hipster": [
+        "Shreddies",
+        "Ready Brek"
+      ],
+      "body": [
+        "Shredded Wheat",
+        "Special K",
+        "Froot Loops",
+        "Lucky Charms",
+        "Frosted Flakes",
+        "Golden Grahams",
+        "Cinnamon Toast Crunch",
+        "Sugar Puffs",
+        "Crunchy Nut",
+        "Alpen",
+        "Honey Nut Cheerios",
+        "Corn Pops",
+        "Frosted Mini-Wheats",
+        "Weetos",
+        "Bran Flakes",
+        "All-Bran",
+        "Oatibix",
+        "Trix",
+        "Cap'n Crunch",
+        "Raisin Bran"
+      ],
+      "tail": [
+        "Count Chocula",
+        "Honey Smacks",
+        "Grape-Nuts",
+        "Wheaties",
+        "Honey Bunches of Oats",
+        "Kix",
+        "Chex",
+        "Cookie Crisp",
+        "Nutri-Grain",
+        "Fruit 'n Fibre",
+        "Sultana Bran",
+        "Honey Monster Puffs",
+        "Crunchy Bran",
+        "Apple Jacks",
+        "Reese's Puffs",
+        "Waffle Crisp",
+        "Frosted Shreddies",
+        "Honey Loops",
+        "Franken Berry"
+      ],
+      "deep": [
+        "Boo Berry",
+        "Cocoa Puffs",
+        "Honeycomb",
+        "Rice Bubbles",
+        "Nesquik",
+        "Corn Chex",
+        "Rice Chex",
+        "Wheat Chex",
+        "Puffed Rice"
+      ],
+      "outlier": [
+        "Ricicles",
+        "Start",
+        "Bran Buds",
+        "Sugar Crisp",
+        "Puffed Wheat"
+      ]
+    },
+    "alias": {
+      "Cornflakes": [
+        "Corn Flakes"
+      ],
+      "Rice Krispies": [
+        "Rice Krispie"
+      ],
+      "Coco Pops": [
+        "Cocopops"
+      ],
+      "Cheerios": [
+        "Cheerio"
+      ],
+      "Cap'n Crunch": [
+        "Captain Crunch"
+      ],
+      "Frosted Mini-Wheats": [
+        "Frosted Mini Wheats"
+      ],
+      "Grape-Nuts": [
+        "Grapenuts"
+      ],
+      "Cocoa Puffs": [
+        "Cocoa Puff"
+      ]
+    },
+    "traps": {
+      "Porridge": "a cooked dish, not a packaged cereal",
+      "Muesli": "a loose mix, not a named product",
+      "Pancakes": "a dish, not a cereal",
+      "Toast": "bread, not a cereal"
+    },
+    "fact": "Cornflakes were created in 1894 at a Battle Creek sanatorium, when a batch of boiled wheat dough was left out and came out as flakes.",
+    "surnames": false
+  },
+  {
+    "id": "cul-wk20261130-disney-character",
+    "cat": "Film",
+    "title": "Hand-Drawn Heroes",
+    "q": "A Disney animated character",
+    "rule": "Characters from Walt Disney Animation Studios feature films and classic shorts count; Pixar characters do not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "Mickey Mouse",
+        "Simba",
+        "Elsa",
+        "Ariel",
+        "Donald Duck",
+        "Cinderella"
+      ],
+      "hipster": [
+        "Stitch",
+        "Mushu"
+      ],
+      "body": [
+        "Aladdin",
+        "Jasmine",
+        "Belle",
+        "Pocahontas",
+        "Mulan",
+        "Tarzan",
+        "Hercules",
+        "Pinocchio",
+        "Dumbo",
+        "Bambi",
+        "Peter Pan",
+        "Goofy",
+        "Pluto",
+        "Tinker Bell",
+        "Captain Hook",
+        "Maleficent",
+        "Ursula",
+        "Cruella de Vil",
+        "Moana",
+        "Olaf",
+        "Rapunzel",
+        "Baloo",
+        "Scar",
+        "Timon",
+        "Pumbaa",
+        "Gaston",
+        "Jafar",
+        "Genie",
+        "Snow White",
+        "Anna",
+        "Beast",
+        "Mowgli"
+      ],
+      "tail": [
+        "Kristoff",
+        "Sebastian",
+        "Flounder",
+        "Prince Eric",
+        "Lumière",
+        "Cogsworth",
+        "Mrs Potts",
+        "Rafiki",
+        "Zazu",
+        "Nala",
+        "Mufasa",
+        "Esmeralda",
+        "Quasimodo",
+        "Frollo",
+        "Megara",
+        "Lilo",
+        "Judy Hopps",
+        "Nick Wilde",
+        "Tiana",
+        "Mirabel",
+        "Raya",
+        "Wreck-It Ralph",
+        "Hades",
+        "Shere Khan",
+        "Thumper",
+        "Flynn Rider",
+        "Winnie the Pooh"
+      ],
+      "deep": [
+        "Dopey",
+        "Grumpy",
+        "Aurora",
+        "Cheshire Cat",
+        "Mad Hatter",
+        "White Rabbit",
+        "Wendy",
+        "Lady",
+        "Tramp",
+        "Jiminy Cricket",
+        "Geppetto",
+        "Lucifer",
+        "Jaq",
+        "Thomas O'Malley",
+        "Pongo",
+        "Perdita",
+        "Oliver",
+        "Dodger",
+        "Basil",
+        "Robin Hood",
+        "Little John",
+        "Maid Marian",
+        "Prince John",
+        "Bernard",
+        "Bianca",
+        "Meeko",
+        "Iago",
+        "Dr Facilier",
+        "Mother Gothel",
+        "Vanellope",
+        "Triton",
+        "Scuttle",
+        "Duchess",
+        "Gus"
+      ],
+      "outlier": [
+        "Gurgi",
+        "Taran",
+        "Ratigan",
+        "Madame Medusa",
+        "Cri-Kee"
+      ]
+    },
+    "alias": {
+      "Mickey Mouse": [
+        "Mickey"
+      ],
+      "Donald Duck": [
+        "Donald"
+      ],
+      "Tinker Bell": [
+        "Tinkerbell"
+      ],
+      "Cruella de Vil": [
+        "Cruella"
+      ],
+      "Judy Hopps": [
+        "Judy"
+      ],
+      "Wreck-It Ralph": [
+        "Ralph"
+      ],
+      "Jiminy Cricket": [
+        "Jiminy"
+      ],
+      "Mother Gothel": [
+        "Gothel"
+      ],
+      "Prince Eric": [
+        "Eric"
+      ],
+      "Thomas O'Malley": [
+        "O'Malley"
+      ],
+      "Flynn Rider": [
+        "Flynn",
+        "Eugene Fitzherbert"
+      ],
+      "Winnie the Pooh": [
+        "Pooh",
+        "Pooh Bear"
+      ],
+      "Aurora": [
+        "Sleeping Beauty"
+      ]
+    },
+    "traps": {
+      "Woody": "Pixar character, not Walt Disney Animation",
+      "Buzz Lightyear": "Pixar character",
+      "Shrek": "DreamWorks, not Disney",
+      "Bugs Bunny": "Warner Bros. character",
+      "SpongeBob SquarePants": "Nickelodeon character"
+    },
+    "fact": "Plane Crazy was animated before Steamboat Willie, but Steamboat Willie (1928) was the first Mickey Mouse cartoon to be released.",
+    "surnames": false
+  },
+  {
+    "id": "cul-wk20261130-rock-band",
+    "cat": "Music",
+    "title": "Amp It Up",
+    "q": "A rock band",
+    "rule": "Bands playing guitar-led rock count, including hard rock, punk and alternative; solo artists and pop acts do not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "The Beatles",
+        "Queen",
+        "The Rolling Stones",
+        "Led Zeppelin",
+        "Pink Floyd",
+        "AC/DC"
+      ],
+      "hipster": [
+        "Radiohead",
+        "Joy Division"
+      ],
+      "body": [
+        "Oasis",
+        "Nirvana",
+        "Coldplay",
+        "U2",
+        "Metallica",
+        "Guns N' Roses",
+        "The Who",
+        "Black Sabbath",
+        "Foo Fighters",
+        "Red Hot Chili Peppers",
+        "Arctic Monkeys",
+        "Blur",
+        "Eagles",
+        "Fleetwood Mac",
+        "Aerosmith",
+        "The Doors",
+        "Deep Purple",
+        "The Clash",
+        "Green Day",
+        "Bon Jovi"
+      ],
+      "tail": [
+        "Muse",
+        "Linkin Park",
+        "The Killers",
+        "Kiss",
+        "The Strokes",
+        "The Smiths",
+        "The Cure",
+        "The Stone Roses",
+        "Pearl Jam",
+        "Soundgarden",
+        "Rush",
+        "Yes",
+        "Genesis",
+        "Jethro Tull",
+        "The Police",
+        "Iron Maiden",
+        "Motorhead",
+        "The Ramones",
+        "Blondie",
+        "Wings"
+      ],
+      "deep": [
+        "Slade",
+        "Sweet",
+        "Mott the Hoople",
+        "Thin Lizzy",
+        "Status Quo",
+        "Television",
+        "Sonic Youth",
+        "Pixies",
+        "Dinosaur Jr.",
+        "Mudhoney",
+        "The Jesus and Mary Chain",
+        "Ride"
+      ],
+      "outlier": [
+        "Gong",
+        "UFO",
+        "Wishbone Ash",
+        "Hawkwind",
+        "Slowdive"
+      ]
+    },
+    "alias": {
+      "The Beatles": [
+        "Beatles"
+      ],
+      "The Rolling Stones": [
+        "Rolling Stones",
+        "Stones"
+      ],
+      "Led Zeppelin": [
+        "Zeppelin"
+      ],
+      "Pink Floyd": [
+        "Floyd"
+      ],
+      "AC/DC": [
+        "ACDC"
+      ],
+      "Radiohead": [
+        "Radio Head"
+      ],
+      "Guns N' Roses": [
+        "Guns and Roses",
+        "GNR"
+      ],
+      "Red Hot Chili Peppers": [
+        "RHCP",
+        "Chili Peppers"
+      ],
+      "The Who": [
+        "Who"
+      ],
+      "Black Sabbath": [
+        "Sabbath"
+      ],
+      "The Doors": [
+        "Doors"
+      ],
+      "The Clash": [
+        "Clash"
+      ],
+      "The Killers": [
+        "Killers"
+      ],
+      "The Smiths": [
+        "Smiths"
+      ],
+      "The Cure": [
+        "Cure"
+      ],
+      "The Stone Roses": [
+        "Stone Roses"
+      ],
+      "The Police": [
+        "Police"
+      ],
+      "The Strokes": [
+        "Strokes"
+      ],
+      "The Ramones": [
+        "Ramones"
+      ],
+      "Motorhead": [
+        "Motörhead"
+      ],
+      "Status Quo": [
+        "Quo"
+      ],
+      "Dinosaur Jr.": [
+        "Dinosaur Jr"
+      ],
+      "The Jesus and Mary Chain": [
+        "Jesus and Mary Chain"
+      ],
+      "Eagles": [
+        "The Eagles"
+      ],
+      "Sweet": [
+        "The Sweet"
+      ],
+      "Pixies": [
+        "The Pixies"
+      ],
+      "Arctic Monkeys": [
+        "The Arctic Monkeys"
+      ]
+    },
+    "traps": {
+      "ABBA": "pop group, not rock",
+      "Madonna": "solo pop artist",
+      "Justin Bieber": "solo pop artist",
+      "Boyzone": "boy band, not rock"
+    },
+    "fact": "The Beatles' album Please Please Me topped the UK album chart in 1963.",
+    "surnames": false
+  },
+  {
+    "id": "cul-wk20261130-soft-drink",
+    "cat": "Drink",
+    "title": "Fizz Frenzy",
+    "q": "A soft drink",
+    "rule": "Non-alcoholic ready-to-drink fizzy drinks count, brands or generics; juices, squash, water, tea, coffee and energy drinks do not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "Coca-Cola",
+        "Pepsi",
+        "Fanta",
+        "Sprite",
+        "7 Up",
+        "Lemonade"
+      ],
+      "hipster": [
+        "Irn-Bru",
+        "Vimto"
+      ],
+      "body": [
+        "Dr Pepper",
+        "Tango",
+        "Lilt",
+        "Tizer",
+        "Mountain Dew",
+        "Ginger Ale",
+        "Tonic Water",
+        "Schweppes",
+        "Sunkist",
+        "Orangina",
+        "Fresca",
+        "Tab",
+        "Cherryade",
+        "Cola"
+      ],
+      "tail": [
+        "Diet Coke",
+        "Pepsi Max",
+        "Diet Pepsi",
+        "Coke Zero",
+        "Sprite Zero",
+        "Cherry Coke",
+        "Cream Soda",
+        "Root Beer",
+        "Ginger Beer",
+        "Limeade",
+        "Sarsaparilla",
+        "Dandelion and Burdock",
+        "Squirt",
+        "Faygo",
+        "Shasta",
+        "Mello Yello",
+        "Sun Drop",
+        "Crush",
+        "Bitter Lemon",
+        "Club Soda",
+        "Seltzer",
+        "Panda Pops"
+      ],
+      "deep": [
+        "Cheerwine",
+        "Moxie",
+        "Inca Kola",
+        "Big Red",
+        "Bundaberg",
+        "Ting",
+        "Barq's",
+        "Vernors",
+        "Chinotto"
+      ],
+      "outlier": [
+        "Kas",
+        "Jolt",
+        "Surge",
+        "Mirinda",
+        "Ramune"
+      ]
+    },
+    "alias": {
+      "Coca-Cola": [
+        "Coke",
+        "Coca Cola"
+      ],
+      "Pepsi": [
+        "Pepsi Cola"
+      ],
+      "7 Up": [
+        "7UP",
+        "Seven Up"
+      ],
+      "Irn-Bru": [
+        "Irn Bru"
+      ],
+      "Dr Pepper": [
+        "Dr. Pepper"
+      ],
+      "Coke Zero": [
+        "Coca-Cola Zero"
+      ],
+      "Tonic Water": [
+        "Tonic"
+      ],
+      "Barq's": [
+        "Barqs"
+      ],
+      "Sprite Zero": [
+        "Sprite Zero Sugar"
+      ]
+    },
+    "traps": {
+      "Red Bull": "energy drink, excluded by the rule",
+      "Orange Juice": "a juice, not a fizzy drink",
+      "Squash": "a concentrate, not a ready-to-drink drink",
+      "Champagne": "alcoholic, so excluded"
+    },
+    "fact": "Coca-Cola was first sold in 1886 in Atlanta, Georgia, after a pharmacist devised it as a tonic.",
+    "surnames": false
+  },
+  {
+    "id": "cul-wk20261130-tv-detective",
+    "cat": "TV",
+    "title": "Case Closed",
+    "q": "A TV detective",
+    "rule": "Fictional detectives who appear in UK or US TV series count, including private eyes and spin-offs; real-life detectives do not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "Columbo",
+        "Sherlock Holmes",
+        "Poirot",
+        "Morse",
+        "Kojak",
+        "Miss Marple"
+      ],
+      "hipster": [
+        "Vera",
+        "Cadfael"
+      ],
+      "body": [
+        "Frost",
+        "Rebus",
+        "Taggart",
+        "Lewis",
+        "Ironside",
+        "Cagney",
+        "Rockford",
+        "Magnum",
+        "Starsky",
+        "Hutch",
+        "Crockett",
+        "Monk",
+        "Barnaby",
+        "Father Brown",
+        "Luther",
+        "Foyle",
+        "Tennison",
+        "Dalgliesh",
+        "Dalziel",
+        "Mannix",
+        "Cannon",
+        "McGarrett",
+        "Jessica Fletcher"
+      ],
+      "tail": [
+        "Pascoe",
+        "Wycliffe",
+        "Bergerac",
+        "Jack Regan",
+        "Hetty Wainthropp",
+        "Lynley",
+        "Castle",
+        "Remington Steele",
+        "Shawn Spencer",
+        "Benson",
+        "Stabler",
+        "Rizzoli",
+        "Mike Hammer",
+        "Lestrade",
+        "Tubbs",
+        "Lacey",
+        "Jonathan Creek"
+      ],
+      "deep": [
+        "Harry O",
+        "Ellery Queen",
+        "Hunter",
+        "Nash Bridges",
+        "Briscoe",
+        "Goren",
+        "Bosch",
+        "Dempsey",
+        "Shoestring",
+        "Nero Wolfe"
+      ],
+      "outlier": [
+        "Gently",
+        "Perez",
+        "Makepeace",
+        "Banacek"
+      ]
+    },
+    "alias": {
+      "Sherlock Holmes": [
+        "Sherlock"
+      ],
+      "Poirot": [
+        "Hercule Poirot"
+      ],
+      "Morse": [
+        "Inspector Morse"
+      ],
+      "Miss Marple": [
+        "Marple",
+        "Jane Marple"
+      ],
+      "Kojak": [
+        "Theo Kojak"
+      ],
+      "Vera": [
+        "Vera Stanhope"
+      ],
+      "Cadfael": [
+        "Brother Cadfael"
+      ],
+      "Frost": [
+        "Jack Frost"
+      ],
+      "Rebus": [
+        "John Rebus"
+      ],
+      "Lewis": [
+        "Robbie Lewis"
+      ],
+      "Ironside": [
+        "Robert Ironside"
+      ],
+      "Cagney": [
+        "Christine Cagney"
+      ],
+      "Lacey": [
+        "Mary Beth Lacey"
+      ],
+      "Rockford": [
+        "Jim Rockford"
+      ],
+      "Magnum": [
+        "Thomas Magnum"
+      ],
+      "Starsky": [
+        "David Starsky"
+      ],
+      "Crockett": [
+        "Sonny Crockett"
+      ],
+      "Monk": [
+        "Adrian Monk"
+      ],
+      "Barnaby": [
+        "Tom Barnaby"
+      ],
+      "Father Brown": [
+        "Brown"
+      ],
+      "Luther": [
+        "John Luther"
+      ],
+      "Tennison": [
+        "Jane Tennison"
+      ],
+      "Foyle": [
+        "Christopher Foyle"
+      ],
+      "Dalgliesh": [
+        "Adam Dalgliesh"
+      ],
+      "Dalziel": [
+        "Andy Dalziel"
+      ],
+      "Cannon": [
+        "Frank Cannon"
+      ],
+      "Mannix": [
+        "Joe Mannix"
+      ],
+      "McGarrett": [
+        "Steve McGarrett"
+      ],
+      "Jessica Fletcher": [
+        "Fletcher"
+      ],
+      "Taggart": [
+        "Jim Taggart"
+      ],
+      "Pascoe": [
+        "Peter Pascoe"
+      ],
+      "Bergerac": [
+        "Jim Bergerac"
+      ],
+      "Jack Regan": [
+        "Regan"
+      ],
+      "Hetty Wainthropp": [
+        "Hetty"
+      ],
+      "Castle": [
+        "Richard Castle"
+      ],
+      "Remington Steele": [
+        "Steele"
+      ],
+      "Shawn Spencer": [
+        "Spencer"
+      ],
+      "Benson": [
+        "Olivia Benson"
+      ],
+      "Stabler": [
+        "Elliot Stabler"
+      ],
+      "Rizzoli": [
+        "Jane Rizzoli"
+      ],
+      "Mike Hammer": [
+        "Hammer"
+      ],
+      "Lestrade": [
+        "Greg Lestrade"
+      ],
+      "Tubbs": [
+        "Ricardo Tubbs"
+      ],
+      "Jonathan Creek": [
+        "Creek"
+      ],
+      "Harry O": [
+        "Harry Orwell"
+      ],
+      "Ellery Queen": [
+        "Queen"
+      ],
+      "Hunter": [
+        "Rick Hunter"
+      ],
+      "Nash Bridges": [
+        "Nash"
+      ],
+      "Briscoe": [
+        "Lennie Briscoe"
+      ],
+      "Goren": [
+        "Robert Goren"
+      ],
+      "Bosch": [
+        "Harry Bosch"
+      ],
+      "Shoestring": [
+        "Eddie Shoestring"
+      ],
+      "Nero Wolfe": [
+        "Wolfe"
+      ],
+      "Gently": [
+        "George Gently"
+      ],
+      "Perez": [
+        "Jimmy Perez"
+      ],
+      "Makepeace": [
+        "Harriet Makepeace"
+      ],
+      "Banacek": [
+        "Thomas Banacek"
+      ],
+      "Hutch": [
+        "Ken Hutchinson"
+      ]
+    },
+    "traps": {
+      "Mulder": "FBI agent, not a detective",
+      "Maigret": "French detective, not UK or US",
+      "Wallander": "Swedish detective, not UK or US",
+      "Jack Bauer": "counter-terror agent, not a detective",
+      "Gil Grissom": "CSI supervisor, not a detective"
+    },
+    "fact": "Peter Falk wore his own raincoat as Columbo, and the character first appeared on stage and in a 1960 TV play before the famous series.",
+    "surnames": false
+  },
+  {
+    "id": "geo-wk20261130-uk-town",
+    "cat": "UK",
+    "title": "Mind the Gap",
+    "q": "A UK town or city",
+    "rule": "Any named UK town or city counts across all four nations; villages and regions do not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "London",
+        "Manchester",
+        "Birmingham",
+        "Liverpool",
+        "Edinburgh",
+        "Glasgow"
+      ],
+      "hipster": [
+        "Bath",
+        "Whitby"
+      ],
+      "body": [
+        "Cardiff",
+        "Belfast",
+        "Leeds",
+        "Sheffield",
+        "Newcastle",
+        "Bristol",
+        "Nottingham",
+        "Leicester",
+        "Oxford",
+        "Cambridge",
+        "Brighton",
+        "York",
+        "Southampton",
+        "Portsmouth",
+        "Plymouth",
+        "Aberdeen",
+        "Dundee",
+        "Swansea",
+        "Stoke-on-Trent",
+        "Coventry"
+      ],
+      "tail": [
+        "Derby",
+        "Hull",
+        "Bradford",
+        "Wakefield",
+        "Wolverhampton",
+        "Reading",
+        "Milton Keynes",
+        "Swindon",
+        "Peterborough",
+        "Lincoln",
+        "Chester",
+        "Durham",
+        "Salisbury",
+        "Winchester",
+        "Canterbury",
+        "Exeter",
+        "Gloucester",
+        "Hereford",
+        "Worcester",
+        "Carlisle",
+        "St Albans"
+      ],
+      "deep": [
+        "Stirling",
+        "Inverness",
+        "Perth",
+        "Ayr",
+        "Oban",
+        "Dumfries",
+        "Kendal",
+        "Ludlow",
+        "Ripon",
+        "Wells",
+        "Ely",
+        "Truro",
+        "Penzance",
+        "Llandudno"
+      ],
+      "outlier": [
+        "Ilfracombe",
+        "Hebden Bridge",
+        "Ullapool",
+        "Lerwick",
+        "Kirkwall"
+      ]
+    },
+    "alias": {
+      "Stoke-on-Trent": [
+        "Stoke"
+      ],
+      "Hull": [
+        "Kingston upon Hull"
+      ],
+      "Milton Keynes": [
+        "MK"
+      ],
+      "Brighton": [
+        "Brighton and Hove"
+      ],
+      "Newcastle": [
+        "Newcastle upon Tyne"
+      ],
+      "St Albans": [
+        "St. Albans",
+        "Saint Albans"
+      ]
+    },
+    "traps": {
+      "Dublin": "capital of Ireland, not the UK",
+      "Paris": "a French city",
+      "Toronto": "a Canadian city",
+      "New York": "a US city"
+    },
+    "fact": "Wells in Somerset is one of England's smallest cities by population.",
+    "surnames": false
+  },
+  {
+    "id": "geo-wk20261130-us-city",
+    "cat": "World",
+    "title": "City Limits",
+    "q": "A US city",
+    "rule": "Any US city counts, including the national capital; a bare state name on its own does not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "New York City",
+        "Los Angeles",
+        "Chicago",
+        "San Francisco",
+        "Las Vegas",
+        "Miami"
+      ],
+      "hipster": [
+        "Nashville",
+        "New Orleans"
+      ],
+      "body": [
+        "Houston",
+        "Boston",
+        "Seattle",
+        "Philadelphia",
+        "Washington, D.C.",
+        "Dallas",
+        "Atlanta",
+        "Denver",
+        "Phoenix",
+        "San Diego",
+        "Detroit",
+        "Orlando",
+        "Memphis",
+        "Baltimore",
+        "Portland",
+        "Austin",
+        "Pittsburgh",
+        "Cleveland",
+        "St. Louis",
+        "Minneapolis",
+        "Honolulu",
+        "Salt Lake City",
+        "Charlotte",
+        "Tampa"
+      ],
+      "tail": [
+        "Indianapolis",
+        "Kansas City",
+        "Milwaukee",
+        "Columbus",
+        "Cincinnati",
+        "Sacramento",
+        "Albuquerque",
+        "Tucson",
+        "Omaha",
+        "Tulsa",
+        "Oklahoma City",
+        "Louisville",
+        "Richmond",
+        "Buffalo",
+        "Rochester",
+        "Anchorage",
+        "Boise",
+        "Reno",
+        "Santa Fe",
+        "Birmingham",
+        "Jacksonville",
+        "Savannah",
+        "Charleston",
+        "Raleigh",
+        "Madison",
+        "Providence",
+        "Hartford",
+        "Des Moines",
+        "Wichita",
+        "El Paso"
+      ],
+      "deep": [
+        "Fargo",
+        "Duluth",
+        "Toledo",
+        "Akron",
+        "Spokane",
+        "Tacoma",
+        "Eugene",
+        "Boulder",
+        "Asheville",
+        "Chattanooga",
+        "Knoxville",
+        "Lincoln",
+        "Peoria",
+        "Dayton",
+        "Fresno",
+        "Bakersfield",
+        "Yonkers",
+        "Cheyenne",
+        "Helena",
+        "Pierre"
+      ],
+      "outlier": [
+        "Kalamazoo",
+        "Poughkeepsie",
+        "Hoboken",
+        "Ketchikan",
+        "Oshkosh"
+      ]
+    },
+    "alias": {
+      "New York City": [
+        "New York",
+        "NYC"
+      ],
+      "Los Angeles": [
+        "LA"
+      ],
+      "San Francisco": [
+        "SF",
+        "San Fran",
+        "Frisco"
+      ],
+      "Las Vegas": [
+        "Vegas"
+      ],
+      "New Orleans": [
+        "NOLA"
+      ],
+      "Washington, D.C.": [
+        "Washington DC",
+        "DC",
+        "Washington"
+      ],
+      "St. Louis": [
+        "St Louis"
+      ],
+      "Salt Lake City": [
+        "SLC"
+      ],
+      "Oklahoma City": [
+        "OKC"
+      ]
+    },
+    "traps": {
+      "Texas": "a state, not a city",
+      "Florida": "a state, not a city",
+      "Mexico City": "not in the US",
+      "Toronto": "a Canadian city"
+    },
+    "fact": "Chicago's Willis Tower was the tallest building in the world from 1973 to 1998.",
+    "surnames": false
+  },
+  {
+    "id": "his-wk20261130-explorer",
+    "cat": "Exploration",
+    "title": "Off the Map",
+    "q": "A famous explorer",
+    "rule": "Real historical explorers count by surname; fictional explorers and modern astronauts do not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "Columbus",
+        "Magellan",
+        "Cook",
+        "Polo",
+        "Hillary",
+        "Shackleton"
+      ],
+      "hipster": [
+        "Stanley",
+        "Amundsen"
+      ],
+      "body": [
+        "Scott",
+        "Livingstone",
+        "Vespucci",
+        "Cabot",
+        "Da Gama",
+        "Drake",
+        "Raleigh",
+        "Champlain",
+        "Cartier",
+        "Hudson",
+        "Tasman",
+        "Dias",
+        "Vancouver",
+        "Burke",
+        "Wills",
+        "Bering",
+        "Peary",
+        "Nansen",
+        "Franklin",
+        "Lewis",
+        "Clark"
+      ],
+      "tail": [
+        "Pizarro",
+        "Cortés",
+        "Balboa",
+        "de León",
+        "Coronado",
+        "de Soto",
+        "Cabral",
+        "Zheng He",
+        "Ibn Battuta",
+        "Humboldt",
+        "Park",
+        "Burton",
+        "Speke",
+        "Baker",
+        "Mawson",
+        "Byrd",
+        "Fawcett"
+      ],
+      "deep": [
+        "Dampier",
+        "Bougainville",
+        "La Pérouse",
+        "Joliet",
+        "Marquette",
+        "La Salle",
+        "Kane",
+        "Greely",
+        "Bruce",
+        "Lander",
+        "Clapperton",
+        "Heyerdahl",
+        "Nachtigal"
+      ],
+      "outlier": [
+        "Pytheas",
+        "Hanno",
+        "Ohthere",
+        "Bjarni",
+        "Erikson"
+      ]
+    },
+    "alias": {
+      "Columbus": [
+        "Christopher Columbus"
+      ],
+      "Magellan": [
+        "Ferdinand Magellan"
+      ],
+      "Cook": [
+        "James Cook",
+        "Captain Cook",
+        "Captain James Cook"
+      ],
+      "Polo": [
+        "Marco Polo"
+      ],
+      "Hillary": [
+        "Edmund Hillary"
+      ],
+      "Shackleton": [
+        "Ernest Shackleton"
+      ],
+      "Stanley": [
+        "Henry Morton Stanley"
+      ],
+      "Amundsen": [
+        "Roald Amundsen"
+      ],
+      "Scott": [
+        "Robert Falcon Scott"
+      ],
+      "Livingstone": [
+        "David Livingstone"
+      ],
+      "Vespucci": [
+        "Amerigo Vespucci"
+      ],
+      "Cabot": [
+        "John Cabot"
+      ],
+      "Da Gama": [
+        "Vasco da Gama",
+        "Gama"
+      ],
+      "Drake": [
+        "Francis Drake"
+      ],
+      "Raleigh": [
+        "Walter Raleigh"
+      ],
+      "Champlain": [
+        "Samuel de Champlain"
+      ],
+      "Cartier": [
+        "Jacques Cartier"
+      ],
+      "Hudson": [
+        "Henry Hudson"
+      ],
+      "Tasman": [
+        "Abel Tasman"
+      ],
+      "Dias": [
+        "Bartolomeu Dias"
+      ],
+      "Vancouver": [
+        "George Vancouver"
+      ],
+      "Burke": [
+        "Robert O'Hara Burke"
+      ],
+      "Wills": [
+        "William John Wills"
+      ],
+      "Bering": [
+        "Vitus Bering"
+      ],
+      "Peary": [
+        "Robert Peary"
+      ],
+      "Nansen": [
+        "Fridtjof Nansen"
+      ],
+      "Franklin": [
+        "John Franklin"
+      ],
+      "Lewis": [
+        "Meriwether Lewis"
+      ],
+      "Clark": [
+        "William Clark"
+      ],
+      "Pizarro": [
+        "Francisco Pizarro"
+      ],
+      "Cortés": [
+        "Hernan Cortes",
+        "Cortez"
+      ],
+      "Balboa": [
+        "Vasco Nunez de Balboa"
+      ],
+      "de León": [
+        "Ponce de Leon",
+        "Ponce"
+      ],
+      "Coronado": [
+        "Francisco Vasquez de Coronado"
+      ],
+      "de Soto": [
+        "Hernando de Soto"
+      ],
+      "Cabral": [
+        "Pedro Alvares Cabral"
+      ],
+      "Zheng He": [
+        "Zheng Ho"
+      ],
+      "Ibn Battuta": [
+        "Ibn Battutah"
+      ],
+      "Humboldt": [
+        "Alexander von Humboldt"
+      ],
+      "Park": [
+        "Mungo Park"
+      ],
+      "Burton": [
+        "Richard Burton"
+      ],
+      "Speke": [
+        "John Hanning Speke"
+      ],
+      "Baker": [
+        "Samuel Baker"
+      ],
+      "Mawson": [
+        "Douglas Mawson"
+      ],
+      "Byrd": [
+        "Richard Byrd"
+      ],
+      "Fawcett": [
+        "Percy Fawcett"
+      ],
+      "Dampier": [
+        "William Dampier"
+      ],
+      "Bougainville": [
+        "Louis de Bougainville"
+      ],
+      "Kane": [
+        "Elisha Kent Kane"
+      ],
+      "Greely": [
+        "Adolphus Greely"
+      ],
+      "Bruce": [
+        "James Bruce"
+      ],
+      "Lander": [
+        "Richard Lander"
+      ],
+      "Clapperton": [
+        "Hugh Clapperton"
+      ],
+      "Heyerdahl": [
+        "Thor Heyerdahl"
+      ],
+      "Nachtigal": [
+        "Gustav Nachtigal"
+      ],
+      "Erikson": [
+        "Leif Erikson",
+        "Leif Ericson",
+        "Eriksson",
+        "Leif Erikson"
+      ],
+      "Joliet": [
+        "Jolliet"
+      ],
+      "La Pérouse": [
+        "La Perouse"
+      ]
+    },
+    "traps": {
+      "Armstrong": "astronaut, excluded as a modern figure",
+      "Gagarin": "cosmonaut, excluded as a modern figure",
+      "Indiana Jones": "fictional",
+      "Sinbad": "fictional sailor"
+    },
+    "fact": "Zheng He led Chinese treasure voyages in the early 1400s, with fleets far larger than Columbus's ships.",
+    "surnames": true
+  },
+  {
+    "id": "sci-wk20261130-insect",
+    "cat": "Animals",
+    "title": "Six Legs Only",
+    "q": "An insect",
+    "rule": "True insects count; arachnids, crustaceans and myriapods (the eight-legged and many-legged creatures) do not.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "Butterfly",
+        "Bee",
+        "Ladybird",
+        "Ant",
+        "Wasp",
+        "Mosquito"
+      ],
+      "hipster": [
+        "Earwig",
+        "Mayfly"
+      ],
+      "body": [
+        "Dragonfly",
+        "Moth",
+        "Cockroach",
+        "Termite",
+        "Beetle",
+        "Grasshopper",
+        "Cricket",
+        "Housefly",
+        "Hoverfly",
+        "Bumblebee",
+        "Locust",
+        "Aphid",
+        "Firefly",
+        "Stag Beetle",
+        "Damselfly",
+        "Flea",
+        "Weevil",
+        "Lacewing",
+        "Silverfish"
+      ],
+      "tail": [
+        "Cicada",
+        "Praying Mantis",
+        "Stick Insect",
+        "Cabbage White",
+        "Red Admiral",
+        "Painted Lady",
+        "Thrips",
+        "Leafhopper",
+        "Shield Bug",
+        "Water Boatman",
+        "Pond Skater",
+        "Antlion",
+        "Caddisfly",
+        "Stonefly",
+        "Sawfly",
+        "Bluebottle",
+        "Blackfly",
+        "Crane Fly",
+        "Horsefly"
+      ],
+      "deep": [
+        "Scarab",
+        "Dung Beetle",
+        "Bombardier Beetle",
+        "Tsetse Fly",
+        "Cochineal",
+        "Ichneumon",
+        "Rhinoceros Beetle",
+        "Bee-fly",
+        "Assassin Bug"
+      ],
+      "outlier": [
+        "Dobsonfly",
+        "Snakefly",
+        "Scorpionfly",
+        "Lacebug",
+        "Rove Beetle"
+      ]
+    },
+    "alias": {
+      "Ladybird": [
+        "Ladybug"
+      ],
+      "Bumblebee": [
+        "Bumble Bee"
+      ],
+      "Dragonfly": [
+        "Dragon Fly"
+      ],
+      "Praying Mantis": [
+        "Mantis"
+      ],
+      "Crane Fly": [
+        "Crane-fly"
+      ],
+      "Butterfly": [
+        "Butterflies"
+      ],
+      "Aphid": [
+        "Greenfly"
+      ],
+      "Pond Skater": [
+        "Water Strider"
+      ],
+      "Bee": [
+        "Honeybee",
+        "Honey Bee"
+      ],
+      "Firefly": [
+        "Lightning Bug"
+      ]
+    },
+    "traps": {
+      "Spider": "an arachnid, not an insect",
+      "Scorpion": "an arachnid, not an insect",
+      "Woodlouse": "a crustacean, not an insect",
+      "Centipede": "a myriapod, not an insect",
+      "Tick": "an arachnid, not an insect"
+    },
+    "fact": "Butterflies taste with their feet, which carry taste receptors.",
+    "surnames": false
+  },
+  {
+    "id": "spo-wk20261130-tennis-player",
+    "cat": "Sport",
+    "title": "Love All",
+    "q": "A tennis player",
+    "rule": "Professional players, past or present, count by surname; a shared surname counts once.",
+    "level": 1,
+    "tiers": {
+      "head": [
+        "Federer",
+        "Nadal",
+        "Djokovic",
+        "Williams",
+        "Sampras",
+        "Borg"
+      ],
+      "hipster": [
+        "Navratilova",
+        "Connors"
+      ],
+      "body": [
+        "McEnroe",
+        "Agassi",
+        "Graf",
+        "Seles",
+        "Becker",
+        "Lendl",
+        "Murray",
+        "Sharapova",
+        "Hingis",
+        "Kournikova",
+        "Edberg",
+        "Hewitt",
+        "Chang",
+        "Ivanisevic",
+        "Safin",
+        "Courier",
+        "Wilander",
+        "Laver",
+        "Alcaraz",
+        "Henman",
+        "Sinner"
+      ],
+      "tail": [
+        "Henin",
+        "Clijsters",
+        "Kuerten",
+        "Rafter",
+        "Ferrer",
+        "Sabatini",
+        "Evert",
+        "Court",
+        "Stosur",
+        "Wozniacki",
+        "Halep",
+        "Kvitova",
+        "Bartoli",
+        "Barty",
+        "Osaka",
+        "Raducanu",
+        "Swiatek",
+        "Gauff",
+        "Kyrgios",
+        "Wawrinka"
+      ],
+      "deep": [
+        "Krajicek",
+        "Rios",
+        "Kafelnikov",
+        "Rusedski",
+        "Roddick",
+        "Muster",
+        "Stich",
+        "Pierce",
+        "Capriati",
+        "Davenport",
+        "Mauresmo",
+        "Kerber",
+        "Muguruza",
+        "Tsonga",
+        "Ferrero",
+        "Berdych",
+        "Del Potro",
+        "Soderling",
+        "Isner",
+        "Raonic",
+        "Zverev",
+        "Tsitsipas",
+        "Medvedev",
+        "Nishikori"
+      ],
+      "outlier": [
+        "Gonzales",
+        "Bueno",
+        "Kodes",
+        "Stolle",
+        "Emerson"
+      ]
+    },
+    "alias": {
+      "Federer": [
+        "Roger Federer"
+      ],
+      "Nadal": [
+        "Rafael Nadal",
+        "Rafa Nadal",
+        "Rafa"
+      ],
+      "Djokovic": [
+        "Novak Djokovic"
+      ],
+      "Williams": [
+        "Serena Williams",
+        "Venus Williams"
+      ],
+      "Sampras": [
+        "Pete Sampras"
+      ],
+      "Borg": [
+        "Bjorn Borg",
+        "Björn Borg"
+      ],
+      "Navratilova": [
+        "Martina Navratilova"
+      ],
+      "Connors": [
+        "Jimmy Connors"
+      ],
+      "McEnroe": [
+        "John McEnroe"
+      ],
+      "Agassi": [
+        "Andre Agassi"
+      ],
+      "Graf": [
+        "Steffi Graf"
+      ],
+      "Seles": [
+        "Monica Seles"
+      ],
+      "Becker": [
+        "Boris Becker"
+      ],
+      "Lendl": [
+        "Ivan Lendl"
+      ],
+      "Murray": [
+        "Andy Murray"
+      ],
+      "Sharapova": [
+        "Maria Sharapova"
+      ],
+      "Hingis": [
+        "Martina Hingis"
+      ],
+      "Kournikova": [
+        "Anna Kournikova"
+      ],
+      "Edberg": [
+        "Stefan Edberg"
+      ],
+      "Hewitt": [
+        "Lleyton Hewitt"
+      ],
+      "Chang": [
+        "Michael Chang"
+      ],
+      "Ivanisevic": [
+        "Goran Ivanisevic",
+        "Goran Ivanišević"
+      ],
+      "Safin": [
+        "Marat Safin"
+      ],
+      "Courier": [
+        "Jim Courier"
+      ],
+      "Wilander": [
+        "Mats Wilander"
+      ],
+      "Laver": [
+        "Rod Laver"
+      ],
+      "Henin": [
+        "Justine Henin"
+      ],
+      "Clijsters": [
+        "Kim Clijsters"
+      ],
+      "Kuerten": [
+        "Gustavo Kuerten"
+      ],
+      "Rafter": [
+        "Patrick Rafter"
+      ],
+      "Ferrer": [
+        "David Ferrer"
+      ],
+      "Sabatini": [
+        "Gabriela Sabatini"
+      ],
+      "Evert": [
+        "Chris Evert"
+      ],
+      "Court": [
+        "Margaret Court"
+      ],
+      "Stosur": [
+        "Samantha Stosur"
+      ],
+      "Wozniacki": [
+        "Caroline Wozniacki"
+      ],
+      "Halep": [
+        "Simona Halep"
+      ],
+      "Kvitova": [
+        "Petra Kvitova"
+      ],
+      "Bartoli": [
+        "Marion Bartoli"
+      ],
+      "Barty": [
+        "Ashleigh Barty"
+      ],
+      "Osaka": [
+        "Naomi Osaka"
+      ],
+      "Raducanu": [
+        "Emma Raducanu"
+      ],
+      "Krajicek": [
+        "Richard Krajicek"
+      ],
+      "Rios": [
+        "Marcelo Rios"
+      ],
+      "Kafelnikov": [
+        "Yevgeny Kafelnikov"
+      ],
+      "Rusedski": [
+        "Greg Rusedski"
+      ],
+      "Roddick": [
+        "Andy Roddick"
+      ],
+      "Muster": [
+        "Thomas Muster"
+      ],
+      "Stich": [
+        "Michael Stich"
+      ],
+      "Pierce": [
+        "Mary Pierce"
+      ],
+      "Capriati": [
+        "Jennifer Capriati"
+      ],
+      "Davenport": [
+        "Lindsay Davenport"
+      ],
+      "Mauresmo": [
+        "Amelie Mauresmo"
+      ],
+      "Kerber": [
+        "Angelique Kerber"
+      ],
+      "Muguruza": [
+        "Garbiñe Muguruza"
+      ],
+      "Tsonga": [
+        "Jo-Wilfried Tsonga"
+      ],
+      "Ferrero": [
+        "Juan Carlos Ferrero"
+      ],
+      "Berdych": [
+        "Tomas Berdych"
+      ],
+      "Del Potro": [
+        "Juan Martin del Potro"
+      ],
+      "Soderling": [
+        "Robin Soderling"
+      ],
+      "Isner": [
+        "John Isner"
+      ],
+      "Raonic": [
+        "Milos Raonic"
+      ],
+      "Zverev": [
+        "Alexander Zverev"
+      ],
+      "Tsitsipas": [
+        "Stefanos Tsitsipas"
+      ],
+      "Medvedev": [
+        "Daniil Medvedev"
+      ],
+      "Gonzales": [
+        "Pancho Gonzales",
+        "Gonzalez"
+      ],
+      "Bueno": [
+        "Maria Bueno"
+      ],
+      "Kodes": [
+        "Jan Kodes"
+      ],
+      "Stolle": [
+        "Fred Stolle"
+      ],
+      "Emerson": [
+        "Roy Emerson"
+      ],
+      "Alcaraz": [
+        "Carlos Alcaraz"
+      ],
+      "Henman": [
+        "Tim Henman"
+      ],
+      "Sinner": [
+        "Jannik Sinner"
+      ],
+      "Swiatek": [
+        "Iga Swiatek",
+        "Świątek"
+      ],
+      "Gauff": [
+        "Coco Gauff"
+      ],
+      "Kyrgios": [
+        "Nick Kyrgios"
+      ],
+      "Wawrinka": [
+        "Stan Wawrinka"
+      ],
+      "Nishikori": [
+        "Kei Nishikori"
+      ]
+    },
+    "traps": {
+      "Woods": "a golfer, not a tennis player",
+      "Bolt": "a sprinter, not a tennis player",
+      "Phelps": "a swimmer, not a tennis player",
+      "Messi": "a footballer, not a tennis player"
+    },
+    "fact": "Maud Watson won the first women's singles title at Wimbledon in 1884.",
+    "surnames": true
+  }
+]
